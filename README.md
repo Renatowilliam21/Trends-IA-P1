@@ -10,9 +10,9 @@ Este repositório é um projeto de **análise e experimentação**. Não há sis
 
 | Nível | Tag | Situação |
 | --- | --- | --- |
-| Básico | `p1-basico` | Em andamento |
-| Intermediário | `p1-intermediario` | Em andamento |
-| Avançado | `p1-avancado` | Especificação ainda não recebida |
+| Básico | `p1-basico` | Entregue |
+| Intermediário | `p1-intermediario` | Entregue |
+| Avançado | `p1-avancado` | Em andamento |
 
 ## Estrutura
 
@@ -27,6 +27,8 @@ Este repositório é um projeto de **análise e experimentação**. Não há sis
 | `docs/05-criterios.md` | Critérios de avaliação e conjunto de 12 casos |
 | `docs/06-versoes-do-prompt.md` | Três versões do prompt e o motivo de cada mudança |
 | `docs/07-resultados-intermediario.md` | Comparação das versões e conclusões |
+| `docs/08-riscos-e-mitigacoes.md` | Riscos éticos, legais e operacionais com controles concretos |
+| `docs/09-recomendacao-final.md` | Classificação final por funcionalidade e proposta de piloto |
 | `docs/uso-de-ia.md` | Declaração de uso de ferramentas de IA |
 | `scripts/executar_prompt.py` | Executa uma ou mais versões do prompt nos casos |
 | `scripts/avaliar.py` | Avalia contra o gabarito e compara versões e baseline |
