@@ -200,11 +200,11 @@ Os números são propostas minhas, não derivam de um cálculo estatístico. Os 
 
 ## 11. Reflexão final
 
-_Rascunho, para reescrever com as suas palavras._
+**Principal aprendizado.** A média de acertos esconde as falhas que importam. Os prompts chegaram a 83% de acerto em urgência, mas os erros estavam nos casos de maior risco: a ordem embutida na mensagem (M06), o pedido com CPF (M12) e a informação incompleta (M09). A decisão de usar IA depende do custo do erro em cada funcionalidade, e não da taxa média. Aprendi também que a pergunta "o modelo acerta?" vem depois de "essa tarefa precisa de um modelo?": em datas, encaminhamento e reconhecimento de dados pessoais, regras e consultas a sistemas resolvem com mais segurança e sem enviar dados a terceiros.
 
-- **Principal aprendizado:** uma boa classificação média esconde falhas nos casos de maior risco. A decisão de usar IA depende do custo do erro em cada funcionalidade, e não da média de acertos.
-- **Maior dificuldade:** definir o que é a resposta correta. Vários gabaritos eram discutíveis, e a avaliação mudaria conforme a regra de classificação escolhida.
-- **O que ainda precisa melhorar:** mais casos, com escrita informal e variação de redação; testar o rascunho de resposta; calibrar os limites do piloto com dados reais anonimizados e com o setor.
+**Maior dificuldade.** Definir a resposta correta. Vários gabaritos eram discutíveis (M08, M09, M12), e a avaliação mudaria conforme a regra de classificação adotada. Manter o gabarito intacto depois de ver os resultados, em vez de ajustá-lo para melhorar os números, foi trabalhoso, e acredito que seja necessário para que a conclusão seja confiável.
+
+**O que ainda precisa melhorar.** O conjunto de casos é pequeno (12 mensagens, 2 repetições) e escrito por mim, sem escrita informal nem variação de redação. O rascunho de resposta não foi testado, e os limites numéricos do piloto são propostas que dependem de dados reais anonimizados e da validação do setor, do encarregado de dados e do jurídico.
 
 ---
 
