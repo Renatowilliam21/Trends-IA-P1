@@ -11,7 +11,7 @@ Este repositório é um projeto de **análise e experimentação**. Não há sis
 | Nível | Tag | Situação |
 | --- | --- | --- |
 | Básico | `p1-basico` | Em andamento |
-| Intermediário | `p1-intermediario` | Especificação ainda não recebida |
+| Intermediário | `p1-intermediario` | Em andamento |
 | Avançado | `p1-avancado` | Especificação ainda não recebida |
 
 ## Estrutura
@@ -24,8 +24,13 @@ Este repositório é um projeto de **análise e experimentação**. Não há sis
 | `casos/mensagens.toml` | Mensagens fictícias de teste |
 | `docs/03-testes.md` | Registro das execuções do prompt e leitura dos resultados |
 | `docs/04-analise-inicial.md` | Síntese: o que a evidência indica por funcionalidade |
+| `docs/05-criterios.md` | Critérios de avaliação e conjunto de 12 casos |
+| `docs/06-versoes-do-prompt.md` | Três versões do prompt e o motivo de cada mudança |
+| `docs/07-resultados-intermediario.md` | Comparação das versões e conclusões |
 | `docs/uso-de-ia.md` | Declaração de uso de ferramentas de IA |
-| `scripts/executar_prompt.py` | Script opcional para executar o prompt nos casos |
+| `scripts/executar_prompt.py` | Executa uma ou mais versões do prompt nos casos |
+| `scripts/avaliar.py` | Avalia contra o gabarito e compara versões e baseline |
+| `scripts/baseline_regras.py` | Alternativa sem IA, por palavras-chave |
 | `resultados/` | Saídas das execuções (JSONL) |
 
 ## Como executar os testes
@@ -38,6 +43,7 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env      (edite e coloque a sua chave)
 python scripts/executar_prompt.py --repeticoes 2
+python scripts/avaliar.py resultados/execucao_<data>.jsonl
 ```
 
 A chave fica somente no `.env`, que não é versionado.
