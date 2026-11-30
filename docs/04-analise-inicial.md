@@ -6,9 +6,9 @@ Objetivo: mostrar que a decisão sobre usar IA depende da natureza e do risco de
 
 | Funcionalidade | Natureza principal | LLM? | Revisão humana | Conclusão preliminar | Evidência usada |
 | --- | --- | --- | --- | --- | --- |
-| F1 Triagem de mensagens | L | _a preencher_ | _a preencher_ | _a preencher_ | docs/03-testes.md, casos M01 a M07 |
-| F2 _a preencher_ | | | | | |
-| F3 _a preencher_ | | | | | |
+| F1 Triagem de mensagens | L | Sim, como apoio | Em urgência alta, ambiguidade e decisão | Usar com revisão humana (confirmar nos testes) | docs/03-testes.md, casos M01 a M07 |
+| F2 Calendário acadêmico | C | Não como fonte | Só fora do calendário | Alternativa simples; LLM só reescreve texto oficial | análise em docs/02 |
+| F3 Revisão de notas e benefícios | D + R | Não para decidir | Obrigatória | Não delegar a decisão | análise em docs/02 |
 
 ## Parágrafo de conclusão (máx. 10 linhas)
 
