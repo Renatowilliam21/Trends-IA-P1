@@ -2,7 +2,7 @@
 
 **Autor:** Renato William Rodrigues de Souza · **Curso:** Trends IA, projeto P1 · **Data:** 29/11/2026
 **Repositório:** https://github.com/Renatowilliam21/Trends-IA-P1 · **Tags:** `p1-basico`, `p1-intermediario`, `p1-avancado`
-**Vídeo:** _inserir o link do YouTube (não listado)_
+**Vídeo:** https://youtu.be/XHJcVIgzdbk
 
 Os números deste memorando vêm de `resultados/execucao_20261129_215316.jsonl` (Básico) e `resultados/execucao_20261129_220310.jsonl` (Intermediário), avaliados por `scripts/avaliar.py`. Todas as mensagens são fictícias.
 

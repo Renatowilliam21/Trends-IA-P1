@@ -2,7 +2,7 @@
 
 **Autor:** Renato William Rodrigues de Souza · Curso Trends IA
 **Memorando técnico (artefato principal):** [MEMORANDO_TECNICO.md](MEMORANDO_TECNICO.md)
-**Vídeo de apresentação:** _inserir o link do YouTube (não listado)_
+**Vídeo de apresentação:** https://youtu.be/XHJcVIgzdbk
 
 ## Resumo do caso
 
